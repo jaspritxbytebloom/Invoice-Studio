@@ -71,7 +71,6 @@ After adding sanitized screenshots to a screenshots/ folder, uncomment and updat
 | ![Invoices](screenshots/invoices.png) | ![Reports](screenshots/reports.png) |
 -->
 
-## Technology Stack
 
 ## Technology Stack
 
