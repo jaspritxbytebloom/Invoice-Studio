@@ -130,9 +130,20 @@ Invoice Studio is an existing application. Development, documentation, testing, 
 
 ## Release Information
 
-**Showcase version:** v1.0
+**Showcase Version:** v1.0
 
-Release notes and change history may be updated as the project evolves.
+Invoice Studio is presented as an ongoing software development project.
+
+### Version 1.0 — Project Showcase
+
+- Core invoicing and billing workflow presentation.
+- Client and service management.
+- Invoice management.
+- Payment tracking and payment documentation.
+- Reports and application settings.
+- GitHub project documentation and interface showcase.
+
+<sub>This version describes the project showcase. It does not represent a formal software release, independently tested release package or public source-code distribution.</sub>
 
 ## Source Code
 
