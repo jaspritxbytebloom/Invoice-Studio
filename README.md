@@ -113,11 +113,16 @@ The application is deployed in a web-hosting environment supporting PHP and MySQ
 
 ## Security & Privacy
 
-Security and privacy are important considerations in the development and deployment of web applications.
+Security and privacy are important considerations in the development and deployment of Invoice Studio.
 
-This repository does not represent an independent security audit, penetration test or certification. No claim is made that every security control has been independently verified.
+This repository is a project showcase and does not constitute an independent security audit, penetration test or certification.
 
-Public screenshots and documentation should be reviewed to ensure they do not disclose passwords, private credentials, personal client information or financial data.
+- No independent security certification is claimed.
+- Public demonstration images and documentation should exclude sensitive client, financial and authentication information.
+- The public repository does not distribute the application's source code.
+- Security-related improvements and reviews may form part of ongoing development.
+
+Users should not interpret this project showcase as a guarantee of security or suitability for handling sensitive information.
 
 ## Project Status
 
