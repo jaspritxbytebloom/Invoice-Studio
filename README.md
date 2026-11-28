@@ -32,9 +32,6 @@ Invoice Studio provides a centralized interface for managing billing-related act
 
 ## Screenshots
 
-Screenshots are intended to demonstrate the application's user interface and selected workflows.
-## Screenshots
-
 ### Dashboard
 ![Invoice Studio Dashboard](01-dashboard.png)
 
@@ -58,19 +55,6 @@ Screenshots are intended to demonstrate the application's user interface and sel
 
 ### Invoice PDF
 ![Invoice PDF](08-invoice-pdf.png)
-
-<!--
-After adding sanitized screenshots to a screenshots/ folder, uncomment and update this gallery.
-
-| Dashboard | Client Management |
-|---|---|
-| ![Dashboard](screenshots/dashboard.png) | ![Clients](screenshots/clients.png) |
-
-| Invoice Management | Reports |
-|---|---|
-| ![Invoices](screenshots/invoices.png) | ![Reports](screenshots/reports.png) |
--->
-
 
 ## Technology Stack
 
