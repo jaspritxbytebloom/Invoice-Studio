@@ -28,8 +28,6 @@ Invoice Studio provides a centralized interface for managing billing-related act
 - **Bank Account Settings** — Manage bank account details configured within the application.
 - **Application Settings** — Manage application configuration and preferences.
 
-> Feature descriptions should be checked against the currently deployed application before this README is published.
-
 ## Screenshots
 
 ### Dashboard
@@ -68,8 +66,6 @@ Invoice Studio provides a centralized interface for managing billing-related act
 | Bootstrap | UI styling and responsive layout |
 
 <sub>Technology details are presented at a high level. Specific versions and additional dependencies may vary.</sub>
-
-> Confirm the exact libraries and framework versions used in the application before publishing.
 
 ## Architecture Overview
 
