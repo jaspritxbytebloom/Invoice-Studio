@@ -90,14 +90,26 @@ After adding sanitized screenshots to a screenshots/ folder, uncomment and updat
 
 ## Architecture Overview
 
-Invoice Studio uses a server-side web application approach.
+Invoice Studio follows a server-side web application architecture designed to support invoicing and billing management workflows.
 
-- **Frontend:** HTML, CSS, JavaScript and Bootstrap
-- **Backend:** PHP
-- **Database:** MySQL
-- **Web environment:** Apache/PHP environment
+### Application Layers
 
-This is a high-level overview, not a complete technical specification or source-code release.
+- **Presentation Layer** — HTML, CSS, JavaScript and Bootstrap provide the user interface.
+- **Application Layer** — PHP handles application logic, processing and workflow operations.
+- **Data Layer** — MySQL stores and manages application-related data.
+
+### High-Level Workflow
+
+1. Users interact with the application through the web interface.
+2. Application requests are processed by the PHP backend.
+3. Application data is stored in or retrieved from the MySQL database.
+4. Processed information is presented through dashboards, invoice views, reports and document outputs.
+
+### Deployment Environment
+
+The application is deployed in a web-hosting environment supporting PHP and MySQL.
+
+<sub>This overview describes the application's high-level architecture and is not a detailed technical specification.</sub>
 
 ## Security & Privacy
 
