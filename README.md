@@ -14,15 +14,19 @@ This project is presented as a software portfolio showcase. The application sour
 
 ## Features
 
-- **Dashboard** — centralized overview of invoicing activity.
-- **Client Management** — maintain client information and records.
-- **Invoice Management** — create, organize and manage invoices.
-- **Service Catalog** — maintain service-related billing information.
-- **Payment Tracking** — manage and track invoice payment records.
-- **Payment Documentation** — payment-related confirmation and receipt documentation.
-- **Reports** — access invoicing and business reporting.
-- **Settings** — manage application-related settings.
-- **Bank Account Settings** — manage bank account information within the application.
+Invoice Studio provides a centralized interface for managing billing-related activities.
+
+- **Dashboard** — Overview of invoicing and business activity.
+- **Client Management** — Maintain client records and related information.
+- **Invoice Management** — Create, organize and manage invoices.
+- **Invoice Filtering** — Filter and organize invoice records.
+- **Service Catalog** — Maintain reusable service and billing information.
+- **Payment Tracking** — Record and monitor invoice payments.
+- **Payment Confirmation** — Payment-related confirmation documentation.
+- **Receipt & PDF Generation** — Generate invoice and payment documentation in PDF format.
+- **Reports & Analytics** — Review invoicing and billing-related information.
+- **Bank Account Settings** — Manage bank account details configured within the application.
+- **Application Settings** — Manage application configuration and preferences.
 
 > Feature descriptions should be checked against the currently deployed application before this README is published.
 
@@ -69,12 +73,18 @@ After adding sanitized screenshots to a screenshots/ folder, uncomment and updat
 
 ## Technology Stack
 
-- PHP
-- MySQL
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| PHP | Server-side application logic |
+| MySQL | Relational database |
+| HTML5 | Application structure |
+| CSS3 | Interface styling |
+| JavaScript | Client-side interactions |
+| Bootstrap | UI styling and responsive layout |
+
+<sub>Technology details are presented at a high level. Specific versions and additional dependencies may vary.</sub>
 
 > Confirm the exact libraries and framework versions used in the application before publishing.
 
