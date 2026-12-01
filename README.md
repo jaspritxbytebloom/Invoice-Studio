@@ -1,137 +1,125 @@
 # Invoice Studio
 
-**A web-based invoicing and business billing management application.**
+<p align="center">
+  <strong>A web-based invoicing and billing management application.</strong><br />
+  Client management · Invoice workflows · Payment tracking · PDF documents · Reports
+</p>
 
-Invoice Studio is a web application designed to help businesses manage clients, invoices, services, payment records and invoicing-related reporting through a centralized interface.
+<p align="center">
+  <img src="invoice-studio-logo.png" alt="Invoice Studio logo" width="180" />
+</p>
 
 ---
 
-## Overview
+Invoice Studio is a PHP and MySQL web application designed to centralize client records, service catalogues, invoice workflows, payment tracking and billing reports in one interface. This repository serves as a **project showcase** with selected screenshots and documentation; application source code is not distributed here.
 
-Invoice Studio provides a centralized workspace for managing invoicing workflows, from client and service records to invoice creation, payment tracking and reporting.
-
-This project is presented as a software portfolio showcase. The application source code is not distributed through this repository.
-
-## Features
-
-Invoice Studio provides a centralized interface for managing billing-related activities.
-
-- **Dashboard** — Overview of invoicing and business activity.
-- **Client Management** — Maintain client records and related information.
-- **Invoice Management** — Create, organize and manage invoices.
-- **Invoice Filtering** — Filter and organize invoice records.
-- **Service Catalog** — Maintain reusable service and billing information.
-- **Payment Tracking** — Record and monitor invoice payments.
-- **Payment Confirmation** — Payment-related confirmation documentation.
-- **Receipt & PDF Generation** — Generate invoice and payment documentation in PDF format.
-- **Reports & Analytics** — Review invoicing and billing-related information.
-- **Bank Account Settings** — Manage bank account details configured within the application.
-- **Application Settings** — Manage application configuration and preferences.
-
-## Screenshots
+## Application Preview
 
 ### Dashboard
+
 ![Invoice Studio Dashboard](01-dashboard.png)
 
 ### Client Management
+
 ![Client Management](02-client-management.png)
 
-### Reports
-![Reports Dashboard](03-reports.png)
+### Reports & Analytics
+
+![Reports](03-reports.png)
 
 ### Service Catalog
+
 ![Service Catalog](04-service-catalog.png)
 
 ### Invoice Management
+
 ![Invoice Management](05-invoice-management.png)
 
-### Invoice Management — Filters
+### Invoice Filtering
+
 ![Invoice Management Filters](06-invoice-management-filter.png)
 
 ### Payment Confirmation Email
+
 ![Payment Confirmation Email](07-payment-confirmation-email.png)
 
 ### Invoice PDF
+
 ![Invoice PDF](08-invoice-pdf.png)
+
+## Features
+
+- **Dashboard** — centralized overview of invoicing and business activity.
+- **Client management** — maintain client records and related information.
+- **Service catalog** — manage reusable services and billing information.
+- **Invoice management** — create, organize and manage invoice records.
+- **Invoice filtering** — filter and organize invoice records.
+- **Payment tracking** — record and monitor payment activity.
+- **Payment confirmation** — payment-related confirmation documentation.
+- **PDF generation** — generate invoice and payment documents in PDF format.
+- **Reports & analytics** — review billing and invoicing information.
+- **Bank account settings** — manage bank details configured in the application.
+- **Application settings** — manage application configuration and preferences.
 
 ## Technology Stack
 
-| Technology | Purpose |
+| Technology | Role |
 |---|---|
 | PHP | Server-side application logic |
 | MySQL | Relational database |
 | HTML5 | Application structure |
-| CSS3 | Interface styling |
+| CSS3 | Styling and layout |
 | JavaScript | Client-side interactions |
-| Bootstrap | UI styling and responsive layout |
-
-<sub>Technology details are presented at a high level. Specific versions and additional dependencies may vary.</sub>
+| Bootstrap | UI components and responsive styling |
 
 ## Architecture Overview
 
-Invoice Studio follows a server-side web application architecture designed to support invoicing and billing management workflows.
+Invoice Studio uses a server-side web application architecture:
 
-### Application Layers
+- **Presentation layer:** HTML, CSS, JavaScript and Bootstrap.
+- **Application layer:** PHP handles request processing, application logic and workflows.
+- **Data layer:** MySQL stores application data.
 
-- **Presentation Layer** — HTML, CSS, JavaScript and Bootstrap provide the user interface.
-- **Application Layer** — PHP handles application logic, processing and workflow operations.
-- **Data Layer** — MySQL stores and manages application-related data.
+### High-level workflow
 
-### High-Level Workflow
-
-1. Users interact with the application through the web interface.
-2. Application requests are processed by the PHP backend.
-3. Application data is stored in or retrieved from the MySQL database.
-4. Processed information is presented through dashboards, invoice views, reports and document outputs.
-
-### Deployment Environment
-
-The application is deployed in a web-hosting environment supporting PHP and MySQL.
-
-<sub>This overview describes the application's high-level architecture and is not a detailed technical specification.</sub>
+1. Users interact with the application interface.
+2. PHP processes application requests and workflow logic.
+3. MySQL stores and retrieves application data.
+4. Results are presented through the dashboard, management screens, reports and generated documents.
 
 ## Security & Privacy
 
-Security and privacy are important considerations in the development and deployment of Invoice Studio.
+Security and privacy considerations are part of the application's development. This repository is a portfolio showcase and **is not an independent security audit, penetration test or certification**.
 
-This repository is a project showcase and does not constitute an independent security audit, penetration test or certification.
-
+- Public screenshots and documentation should not contain confidential customer, financial or authentication data.
 - No independent security certification is claimed.
-- Public demonstration images and documentation should exclude sensitive client, financial and authentication information.
-- The public repository does not distribute the application's source code.
-- Security-related improvements and reviews may form part of ongoing development.
-
-Users should not interpret this project showcase as a guarantee of security or suitability for handling sensitive information.
+- The repository does not include the application source code.
 
 ## Project Status
 
-Invoice Studio is an existing application. Development, documentation, testing, maintenance and refinements may continue over time.
+**Showcase version:** `v1.0`
 
-## Release Information
+Invoice Studio is an existing project. Documentation, testing, maintenance and refinements may continue over time.
 
-**Showcase Version:** v1.0
+### Showcase scope
 
-Invoice Studio is presented as an ongoing software development project.
+- Client and service management
+- Invoice management and filtering
+- Payment tracking and payment documentation
+- PDF document generation
+- Reports and application settings
+- GitHub documentation and visual showcase
 
-### Version 1.0 — Project Showcase
-
-- Core invoicing and billing workflow presentation.
-- Client and service management.
-- Invoice management.
-- Payment tracking and payment documentation.
-- Reports and application settings.
-- GitHub project documentation and interface showcase.
-
-<sub>This version describes the project showcase. It does not represent a formal software release, independently tested release package or public source-code distribution.</sub>
+This showcase version does not represent a formal downloadable software release or a publicly distributed source package.
 
 ## Source Code
 
-This repository is maintained as a project showcase. The application source code is not publicly distributed through this repository.
+The repository is maintained as a project showcase. Application source code is not publicly distributed here.
 
 ## Developer
 
-Developed as a software development project demonstrating the development and deployment of a web-based invoicing application.
+Developed by **JaspritXByteBloom**.
 
 ---
 
-*Invoice Studio — Project showcase and development documentation.*
+<p align="center">Invoice Studio · Project showcase and development documentation</p>
